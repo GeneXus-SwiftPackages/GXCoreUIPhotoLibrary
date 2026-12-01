@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreUIPhotoLibraryWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXCoreUIPhotoLibraryWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreUIPhotoLibrary",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreUIPhotoLibrary-5.0.0.xcframework.zip",
-			checksum: "f679692fcb786ef9c2cef04342a5aae47a5d378d833bcf78205fbf81411742b3"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreUIPhotoLibrary-5.0.4.xcframework.zip",
+			checksum: "4cb466299ed3214aeca6cd9183d95bbb12a5c81af3e0cbddc94a70eef1f31df2"
 		)
 	]
 )
